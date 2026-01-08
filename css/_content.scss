@@ -30,7 +30,6 @@
   height: 580px;
   position: relative;
   color: $apple-black;
-  overflow: hidden;
   overflow: visible;
   border-left-width: 0px;
   border-right-width: 0px;
@@ -230,7 +229,6 @@
     }
   }
 }
-
 .media-section {
   padding-top: 53px;
   &__title {
@@ -522,4 +520,3 @@
     }
   } 
 }
-
