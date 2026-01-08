@@ -1,0 +1,29 @@
+@use "variables" as *;
+
+@mixin title($size) {
+  font-weight: 600;
+  line-height: 1.07;
+  letter-spacing: -0.28px;
+
+  @if $size == lg {
+    font-size: $font-title-lg;
+  } @else if $size == md {
+    font-size: $font-title-md;
+  } @else if $size == sm {
+    font-size: $font-title-sm;
+  }
+}
+
+@mixin subtitle($size) {
+  font-weight: 400;
+  line-height: 1.14;
+  letter-spacing: 0.196px;
+
+  @if $size == lg {
+    font-size: $font-subtitle-lg;
+  } @else if $size == md {
+    font-size: $font-subtitle-md;
+  } @else if $size == sm {
+    font-size: $font-subtitle-sm;
+  }
+}

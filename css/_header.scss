@@ -1,0 +1,76 @@
+@use "variables" as *;
+
+.apple-header {
+  backdrop-filter: saturate(180%) blur(20px);
+  background: rgba(255, 255, 255, .8);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+  &__nav {
+    max-width: 1024px;
+    margin: 0 auto;
+    padding: 0 22px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 44px;
+    .nav-icon {
+      padding: 0 8px;
+      height: 44px;
+    }
+    .nav-list {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      user-select: none;
+      list-style: none;
+      margin-bottom: 0;
+      padding: 0;
+      &__item {
+        padding: 0 8px;
+        display: inline-flex;
+        > a {
+          font-size: 12px;
+          text-decoration: none;
+          color: rgba(0, 0, 0, .8);
+          white-space: nowrap;
+        }
+      }
+    }
+    .nav-action {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      a {
+        padding: 0 8px;
+        height: 44px;
+        white-space: nowrap;
+      }
+      &__menu {
+        padding: 0 8px;
+        border: none;
+        outline: none;
+        display: none;
+        background: transparent;
+      }
+    }
+  }
+  @media only screen and (max-width: $bp-tablet) {
+    &__nav {
+      padding: 0 8px;
+      height: 48px;
+      justify-content: space-between;
+      .nav-list {
+        display: none;
+      }
+      .nav-action {
+        &__menu {
+          display: flex;
+        }
+      }
+    }
+  }
+}

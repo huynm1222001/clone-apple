@@ -1,0 +1,83 @@
+// Colors
+$apple-gray: #6e6e73;
+$apple-bg: #f5f5f7;
+$apple-white: #fff;
+$apple-black: #000;
+$apple-blue: #0071e3;
+$apple-blue-hover: #0275DF;
+$apple-bg-footer: #1d1d1f;
+$footer-border-color: rgba(255, 255, 255, 0.24);
+
+// Typography
+$font-system: -apple-system, BlinkMacSystemFont,
+  "SF Pro Text", "SF Pro Icons",
+  "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+// Layout
+$header-height: 44px;
+
+// Breakpoints
+$bp-mobile: 734px;
+$bp-tablet: 833px;
+$bp-desktop: 1068px;
+
+// Gap
+$gutter-width-sm: 8px;
+$gutter-width-md: 12px;
+$gutter-width-lg: 16px;
+$gutter-width-xl: 20px;
+
+// Font Size
+$font-title-lg: 56px;
+$font-title-md: 40px;
+$font-title-sm: 32px;
+
+$font-subtitle-lg: 28px;
+$font-subtitle-md: 22px;
+$font-subtitle-sm: 19px;
+
+$fam-active-index: 4;
+$fam-max-items: 10;
+
+:root {
+  --media-gallery-tile-gap: 13px;
+  --media-gallery-button-margin-top: 0;
+  --media-gallery-tile-width: 930px;
+  --media-gallery-tile-height: 523px;
+  --fam-gallery-tile-height: 234px;
+}
+
+.fam-carousel {
+  --media-gallery-tile-width: 417px;
+}
+
+@media(min-width: 1441px) {
+  :root {
+    --media-gallery-tile-width: 1250px;
+    --media-gallery-tile-height: 668px;
+    --fam-gallery-tile-height: 264px;
+  }
+  .fam-carousel {
+    --media-gallery-tile-width: 470px;
+  }
+}
+
+
+@media(max-width: 1068px) {
+  :root {
+    .fam-carousel {
+      --media-gallery-tile-width: 188px;
+    }
+    --media-gallery-tile-width: 688px;
+    --media-gallery-tile-height: 367px;
+    --fam-gallery-tile-height: 254px;
+  }
+}
+
+@media(max-width: 734px) {
+  :root {
+    --media-gallery-tile-width: 275px;
+    --media-gallery-tile-height: 496px;
+    --media-gallery-button-margin-top: 13px
+  }
+}

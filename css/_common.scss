@@ -1,0 +1,64 @@
+@use "variables" as *;
+
+// Button
+.btn-apple {
+  font-size: 16px;
+  line-height: 1.1764805882;
+  font-weight: 400;
+  letter-spacing: -0.016em;
+  border-radius: 980px;
+  padding: 11px 21px;
+  background: none;
+  border: 1px solid transparent;
+  outline: none;
+  cursor: pointer;
+  text-decoration: none;
+
+  &.btn-apple__md {
+    padding: 8px 15px;
+    font-size: 14px;
+    line-height: 1.42859;
+  }
+  
+  @media only screen and (max-width: $bp-mobile) {
+    padding: 7px 15px;
+    font-size: 14px;
+    line-height: 1.42859;
+  }
+}
+
+.btn-apple--primary {
+  @extend .btn-apple;
+  color: $apple-white;
+  background: $apple-blue;
+
+  &:hover {
+    background: $apple-blue-hover;
+  }
+}
+
+.btn-apple--secondary {
+  @extend .btn-apple;
+  color: $apple-blue;
+  border: 1px solid $apple-blue-hover;
+
+  &:hover {
+    background: $apple-blue-hover;
+    color: $apple-white;
+  }
+}
+
+.btn-apple--neutral {
+  @extend .btn-apple;
+  color: $apple-black;
+  background: $apple-bg;
+
+  &:hover {
+    background: $apple-white;
+  }
+}
+
+.text-link {
+  text-decoration: underline;
+  color: #2997ff;
+}

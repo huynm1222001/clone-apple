@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apple</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="apple-header">
+    <nav class="apple-header__nav">
+      <div class="nav-icon">
+        <div>
+          <svg height="44" viewBox="0 0 14 44" width="14" xmlns="http://www.w3.org/2000/svg"><path d="m13.0729 17.6825a3.61 3.61 0 0 0 -1.7248 3.0365 3.5132 3.5132 0 0 0 2.1379 3.2223 8.394 8.394 0 0 1 -1.0948 2.2618c-.6816.9812-1.3943 1.9623-2.4787 1.9623s-1.3633-.63-2.613-.63c-1.2187 0-1.6525.6507-2.644.6507s-1.6834-.9089-2.4787-2.0243a9.7842 9.7842 0 0 1 -1.6628-5.2776c0-3.0984 2.014-4.7405 3.9969-4.7405 1.0535 0 1.9314.6919 2.5924.6919.63 0 1.6112-.7333 2.8092-.7333a3.7579 3.7579 0 0 1 3.1604 1.5802zm-3.7284-2.8918a3.5615 3.5615 0 0 0 .8469-2.22 1.5353 1.5353 0 0 0 -.031-.32 3.5686 3.5686 0 0 0 -2.3445 1.2084 3.4629 3.4629 0 0 0 -.8779 2.1585 1.419 1.419 0 0 0 .031.2892 1.19 1.19 0 0 0 .2169.0207 3.0935 3.0935 0 0 0 2.1586-1.1368z"></path></svg>
+        </div>
+      </div>
+      <ul class="nav-list">
+        <li class="nav-list__item">
+          <a href="#">Store</a>
+        </li>
+        <li class="nav-list__item">
+          <a href="#">Mac</a>
+        </li>
+        <li class="nav-list__item">
+          <a href="#">iPad</a>
+        </li>
+        <li class="nav-list__item">
+          <a href="#">iPhone</a>
+        </li>
+        <li class="nav-list__item">
+          <a href="#">Watch</a>
+        </li>
+        <li class="nav-list__item">
+          <a href="#">Vision</a>
+        </li>
+        <li class="nav-list__item">
+          <a href="#">AirPods</a>
+        </li>
+        <li class="nav-list__item">
+          <a href="#">TV & Home</a>
+        </li>
+        <li class="nav-list__item">
+          <a href="#">Entertainment</a>
+        </li>
+        <li class="nav-list__item">
+          <a href="#">Accessories</a>
+        </li>
+        <li class="nav-list__item">
+          <a href="#">Support</a>
+        </li>
+      </ul>
+      <div class="nav-action">
+        <a href="#">
+          <svg xmlns="http://www.w3.org/2000/svg" width="15px" height="44px" viewBox="0 0 15 44">
+            <path d="M14.298,27.202l-3.87-3.87c0.701-0.929,1.122-2.081,1.122-3.332c0-3.06-2.489-5.55-5.55-5.55c-3.06,0-5.55,2.49-5.55,5.55 c0,3.061,2.49,5.55,5.55,5.55c1.251,0,2.403-0.421,3.332-1.122l3.87,3.87c0.151,0.151,0.35,0.228,0.548,0.228 s0.396-0.076,0.548-0.228C14.601,27.995,14.601,27.505,14.298,27.202z M1.55,20c0-2.454,1.997-4.45,4.45-4.45 c2.454,0,4.45,1.997,4.45,4.45S8.454,24.45,6,24.45C3.546,24.45,1.55,22.454,1.55,20z"></path>
+          </svg>
+        </a>
+        <a href="#">
+          <svg height="44" viewBox="0 0 14 44" width="14" xmlns="http://www.w3.org/2000/svg">
+            <path d="m11.3535 16.0283h-1.0205a3.4229 3.4229 0 0 0 -3.333-2.9648 3.4229 3.4229 0 0 0 -3.333 2.9648h-1.02a2.1184 2.1184 0 0 0 -2.117 2.1162v7.7155a2.1186 2.1186 0 0 0 2.1162 2.1167h8.707a2.1186 2.1186 0 0 0 2.1168-2.1167v-7.7155a2.1184 2.1184 0 0 0 -2.1165-2.1162zm-4.3535-1.8652a2.3169 2.3169 0 0 1 2.2222 1.8652h-4.4444a2.3169 2.3169 0 0 1 2.2222-1.8652zm5.37 11.6969a1.0182 1.0182 0 0 1 -1.0166 1.0171h-8.7069a1.0182 1.0182 0 0 1 -1.0165-1.0171v-7.7155a1.0178 1.0178 0 0 1 1.0166-1.0166h8.707a1.0178 1.0178 0 0 1 1.0164 1.0166z"></path>
+          </svg>
+        </a>
+        <button class="nav-action__menu" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 18 18"><polyline id="globalnav-menutrigger-bread-bottom" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="2 12, 16 12" class="globalnav-menutrigger-bread globalnav-menutrigger-bread-bottom"><animate id="globalnav-anim-menutrigger-bread-bottom-open" attributeName="points" keyTimes="0;0.5;1" dur="0.24s" begin="indefinite" fill="freeze" calcMode="spline" keySplines="0.42, 0, 1, 1;0, 0, 0.58, 1" values=" 2 12, 16 12; 2 9, 16 9; 3.5 15, 15 3.5"></animate><animate id="globalnav-anim-menutrigger-bread-bottom-close" attributeName="points" keyTimes="0;0.5;1" dur="0.24s" begin="indefinite" fill="freeze" calcMode="spline" keySplines="0.42, 0, 1, 1;0, 0, 0.58, 1" values=" 3.5 15, 15 3.5; 2 9, 16 9; 2 12, 16 12"></animate></polyline><polyline id="globalnav-menutrigger-bread-top" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="2 5, 16 5" class="globalnav-menutrigger-bread globalnav-menutrigger-bread-top"><animate id="globalnav-anim-menutrigger-bread-top-open" attributeName="points" keyTimes="0;0.5;1" dur="0.24s" begin="indefinite" fill="freeze" calcMode="spline" keySplines="0.42, 0, 1, 1;0, 0, 0.58, 1" values=" 2 5, 16 5; 2 9, 16 9; 3.5 3.5, 15 15"></animate><animate id="globalnav-anim-menutrigger-bread-top-close" attributeName="points" keyTimes="0;0.5;1" dur="0.24s" begin="indefinite" fill="freeze" calcMode="spline" keySplines="0.42, 0, 1, 1;0, 0, 0.58, 1" values=" 3.5 3.5, 15 15; 2 9, 16 9; 2 5, 16 5"></animate></polyline></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+  <!-- CONTENT -->
+  <main class="apple-main">
+    <section class="product-section">
+      <div class="product-content">
+        <div class="product-content__wrapper">
+          <div class="wrap-introduce">
+            <h2 class="wrap-introduce__title">iPhone</h2>
+            <p class="wrap-introduce__subtitle">Say hello to the latest generation of iPhone.</p>
+            <div class="product-content__wrapper--action">
+              <button class="btn-apple btn-apple--primary">Learn more</button>
+              <button class="btn-apple btn-apple--secondary">Shop iPhone</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-content__img">
+          <figure class="product-content__img--bg product-1"></figure>
+        </div>
+      </div>
+      <div class="product-content">
+        <div class="product-content__wrapper">
+          <div class="wrap-introduce">
+            <h2 class="wrap-introduce__title watch-series"></h2>
+            <p class="wrap-introduce__subtitle">Turn resolutions into routines.<br /> Quit quitting your fitness goals.</p>
+            <div class="product-content__wrapper--action">
+              <button class="btn-apple btn-apple--primary">Learn more</button>
+              <button class="btn-apple btn-apple--secondary">Buy</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-content__img">
+          <figure class="product-content__img--bg product-2"></figure>
+        </div>
+      </div>
+      <div class="product-content">
+        <div class="product-content__wrapper">
+          <div class="wrap-introduce">
+            <h2 class="wrap-introduce__title ipad-air"></h2>
+            <p class="wrap-introduce__subtitle">Now supercharged by the M3 chip.</p>
+            <div class="product-content__wrapper--action">
+              <button class="btn-apple btn-apple--primary">Learn more</button>
+              <button class="btn-apple btn-apple--secondary">Buy</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-content__img">
+          <figure class="product-content__img--bg product-3"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="choice-section">
+      <div class="product-content">
+        <div class="product-content__wrapper is-md">
+          <div class="wrap-introduce">
+            <h2 class="wrap-introduce__title bg-choice bg-choice__fitness"></h2>
+            <p class="wrap-introduce__subtitle">Start the year strong with guided<br /> workouts and meditations.</p>
+            <p class="note">
+              Get up to 3 months on us.<sup class="footnote footnote-number" aria-label="Footnote 1">1</sup>
+            </p>
+            <div class="product-content__wrapper--action">
+              <button class="btn-apple btn-apple__md btn-apple--primary">Learn more</button>
+              <button class="btn-apple btn-apple__md btn-apple--secondary">Try it free</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-content__img">
+          <figure class="product-content__img--bg bg-choice choice-1"></figure>
+        </div>
+      </div>
+      <div class="product-content">
+        <div class="product-content__wrapper is-md">
+          <div class="wrap-introduce">
+            <h2 class="wrap-introduce__title text-white">MacBook Pro 14”</h2>
+            <p class="wrap-introduce__subtitle text-white">Supercharged by M5.</p>
+            <div class="product-content__wrapper--action">
+              <button class="btn-apple btn-apple--primary">Learn more</button>
+              <button class="btn-apple btn-apple--secondary">Buy</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-content__img">
+          <figure class="product-content__img--bg bg-choice choice-2"></figure>
+        </div>
+      </div>
+      <div class="product-content">
+        <div class="product-content__wrapper is-md">
+          <div class="wrap-introduce">
+            <h2 class="wrap-introduce__title bg-choice bg-choice__ultra"></h2>
+            <p class="wrap-introduce__subtitle text-white">Personal beast.</p>
+            <div class="product-content__wrapper--action">
+              <button class="btn-apple btn-apple--primary">Learn more</button>
+              <button class="btn-apple btn-apple--secondary">Buy</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-content__img">
+          <figure class="product-content__img--bg bg-choice choice-3"></figure>
+        </div>
+      </div>
+      <div class="product-content">
+        <div class="product-content__wrapper is-md">
+          <div class="wrap-introduce">
+            <h2 class="wrap-introduce__title">AirPods Pro 3</h2>
+            <p class="wrap-introduce__subtitle">The world’s best in-ear <br /> Active Noise Cancellation.</p>
+            <div class="product-content__wrapper--action">
+              <button class="btn-apple btn-apple--primary">Learn more</button>
+              <button class="btn-apple btn-apple--secondary">Buy</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-content__img">
+          <figure class="product-content__img--bg bg-choice choice-4"></figure>
+        </div>
+      </div>
+      <div class="product-content">
+        <div class="product-content__wrapper is-md">
+          <div class="wrap-introduce">
+            <h2 class="wrap-introduce__title bg-choice bg-choice__tradein"></h2>
+            <p class="wrap-introduce__subtitle">Get up to $180–$670 <br /> in credit when you trade in <br /> iPhone 13 or higher.</p>
+            <div class="product-content__wrapper--action">
+              <button class="btn-apple btn-apple--primary">Get your estimate</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-content__img">
+          <figure class="product-content__img--bg bg-choice choice-5"></figure>
+        </div>
+      </div>
+      <div class="product-content">
+        <div class="product-content__wrapper is-md">
+          <div class="wrap-introduce">
+            <h2 class="wrap-introduce__title bg-choice bg-choice__card"></h2>
+            <p class="wrap-introduce__subtitle">Get up to 3% Daily Cash back <br /> with every purchase.</p>
+            <div class="product-content__wrapper--action">
+              <button class="btn-apple btn-apple--primary">Learn more</button>
+              <button class="btn-apple btn-apple--secondary">Apply now</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-content__img">
+          <figure class="product-content__img--bg bg-choice choice-6"></figure>
+        </div>
+      </div>
+    </section>
+    <section class="media-section is-light">
+      <h2 class="media-section__title">Endless entertainment.</h2>
+      <div class="media-carousel">
+        <ul class="media-carousel__list">
+          <li class="media-carousel__list--item">
+            <a href="#" class="carousel-link">
+              <div class="carousel-link__wrapper">
+                <picture class="media-gallery-bg" data-lazy="">
+                  <source srcset="./assets/media-light/f1-mb.jpg" type="image/jpeg" media="(max-width: 734px)">
+                  <img src="./assets/media-light/f1.jpg" alt="">
+                </picture>
+              </div>
+              <div class="carousel-link__content">
+                <div class="carousel-link__content--type type-active">
+                  <button class="btn-apple btn-apple--neutral">Stream now</button>
+                  <p class="type-film">
+                    <span>Action</span>
+                    Now streaming on Apple TV.
+                  </p>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="media-carousel__list--item is-right">
+            <a href="#" class="carousel-link">
+              <div class="carousel-link__wrapper">
+                <picture class="media-gallery-bg" data-lazy="">
+                  <source srcset="./assets/media-light/bluribus-mb.jpg" type="image/jpeg" media="(max-width: 734px)">
+                  <img src="./assets/media-light/bluribus.jpg" alt="">
+                </picture>
+              </div>
+              <div class="carousel-link__content">
+                <div class="carousel-link__content--type">
+                  <button class="btn-apple btn-apple--neutral">Stream now</button>
+                  <p class="type-film">
+                    <span>Drama</span>
+                    Happiness is a state of mind.
+                  </p>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="media-carousel__list--item is-left">
+            <a href="#" class="carousel-link">
+              <div class="carousel-link__wrapper">
+                <picture class="media-gallery-bg" data-lazy="">
+                  <source srcset="./assets/media-light/shringking-mb.jpg" type="image/jpeg" media="(max-width: 734px)">
+                  <img src="./assets/media-light/shringking.jpg" alt="">
+                </picture>
+              </div>
+              <div class="carousel-link__content">
+                <div class="carousel-link__content--type">
+                  <button class="btn-apple btn-apple--neutral">Stream now</button>
+                  <p class="type-film">
+                    <span>Comedy</span>
+                    Getting it together. Together.
+                  </p>
+                </div>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="fam-carousel">
+        <ul class="fam-carousel__list">
+          <li class="fam-carousel__list--item">
+            <a href="#" class="carousel-link">
+              <div class="carousel-link__wrapper">
+                <picture class="media-gallery-bg" data-lazy="">
+                  <source srcset="./assets/media-light/show/angry-mb.jpg" type="image/jpg" media="(max-width: 1069px)">
+                  <img src="./assets/media-light/show/angry-pc.jpg" alt="">
+                </picture>
+              </div>
+              <div class="carousel-link__content">
+                <div class="carousel-link__content--type">
+                  <p class="type-film">Angry Birds Bounce</p>
+                  <button class="btn-apple btn-apple--neutral btn-apple__md">Play now</button>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="fam-carousel__list--item">
+            <a href="#" class="carousel-link">
+              <div class="carousel-link__wrapper">
+                <picture class="media-gallery-bg" data-lazy="">
+                  <source srcset="./assets/media-light/show/hiit-mb.jpg" type="image/jpg" media="(max-width: 1069px)">
+                  <img src="./assets/media-light/show/hiit-pc.jpg" alt="">
+                </picture>
+              </div>
+              <div class="carousel-link__content">
+                <div class="carousel-link__content--type">
+                  <p class="type-film">Angry Birds Bounce</p>
+                  <button class="btn-apple btn-apple--neutral btn-apple__md">Play now</button>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="fam-carousel__list--item">
+            <a href="#" class="carousel-link">
+              <div class="carousel-link__wrapper">
+                <picture class="media-gallery-bg" data-lazy="">
+                  <source srcset="./assets/media-light/show/nba-mb.jpg" type="image/jpg" media="(max-width: 1069px)">
+                  <img src="./assets/media-light/show/nba-pc.jpg" alt="">
+                </picture>
+              </div>
+              <div class="carousel-link__content">
+                <div class="carousel-link__content--type">
+                  <p class="type-film">NBA 2K26 Arcade Edition</p>
+                  <button class="btn-apple btn-apple--neutral btn-apple__md">Play now</button>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="fam-carousel__list--item">
+            <a href="#" class="carousel-link">
+              <div class="carousel-link__wrapper">
+                <picture class="media-gallery-bg" data-lazy="">
+                  <source srcset="./assets/media-light/show/fitness-mb.jpg" type="image/jpg" media="(max-width: 1069px)">
+                  <img src="./assets/media-light/show/fitness-pc.jpg" alt="">
+                </picture>
+              </div>
+              <div class="carousel-link__content">
+                <div class="carousel-link__content--type">
+                  <p class="type-film">Top Fitness Songs of 2025</p>
+                  <button class="btn-apple btn-apple--neutral btn-apple__md">Watch now</button>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="fam-carousel__list--item">
+            <a href="#" class="carousel-link">
+              <div class="carousel-link__wrapper">
+                <picture class="media-gallery-bg" data-lazy="">
+                  <source srcset="./assets/media-light/show/hiit-mb.jpg" type="image/jpg" media="(max-width: 1069px)">
+                  <img src="./assets/media-light/show/hiit-pc.jpg" alt="">
+                </picture>
+              </div>
+              <div class="carousel-link__content">
+                <div class="carousel-link__content--type">
+                  <p class="type-film">HIIT with Jamie-Ray</p>
+                  <button class="btn-apple btn-apple--neutral btn-apple__md">Watch now</button>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="fam-carousel__list--item">
+            <a href="#" class="carousel-link">
+              <div class="carousel-link__wrapper">
+                <picture class="media-gallery-bg" data-lazy="">
+                  <source srcset="./assets/media-light/show/noshoes-mb.jpg" type="image/jpg" media="(max-width: 1069px)">
+                  <img src="./assets/media-light/show/noshoes-pc.jpg" alt="">
+                </picture>
+              </div>
+              <div class="carousel-link__content">
+                <div class="carousel-link__content--type">
+                  <p class="type-film">Angry Birds Bounce</p>
+                  <button class="btn-apple btn-apple--neutral btn-apple__md">Play now</button>
+                </div>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="media-section__dotnav">
+        <div class="dotnav__wrapper">
+          <span class="dotnav__wrapper-point"></span>
+          <span class="dotnav__wrapper-point"></span>
+          <span class="dotnav__wrapper-point"></span>
+          <span class="dotnav__wrapper-point"></span>
+          <span class="dotnav__wrapper-point"></span>
+        </div>
+      </div>
+    </section>
+    <section class="media-section is-dark">
+      <h2 class="media-section__title">More from Apple.</h2>
+      <div class="media-carousel">
+        <ul class="media-carousel__list">
+          <li class="media-carousel__list--item">
+            <a href="#" class="carousel-link">
+              <div class="carousel-link__wrapper">
+                <picture class="media-gallery-bg" data-lazy="">
+                  <source srcset="./assets/media-dark/underdog.jpg" type="image/jpg" media="(max-width: 734px)">
+                  <img src="./assets/media-dark/underdog.jpg" alt="">
+                </picture>
+              </div>
+              <div class="carousel-link__content">
+                <div class="carousel-link__content--type type-active">
+                  <button class="btn-apple btn-apple--neutral">Watch the firm</button>
+                  <p class="type-film">
+                    <span>The Underdogs: Blue Screen of Death</span>
+                    Apple at Work
+                  </p>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="media-carousel__list--item is-right">
+            <a href="#" class="carousel-link">
+              <div class="carousel-link__wrapper">
+                <picture class="media-gallery-bg" data-lazy="">
+                  <source srcset="./assets/media-dark/beer.jpg" type="image/jpg" media="(max-width: 734px)">
+                  <img src="./assets/media-dark/beer.jpg" alt="">
+                </picture>
+              </div>
+              <div class="carousel-link__content">
+                <div class="carousel-link__content--type">
+                  <button class="btn-apple btn-apple--neutral">Watch the firm</button>
+                  <p class="type-film">
+                    <span>A Critter Carol</span>
+                    Shot on iPhone 17 Pro
+                  </p>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="media-carousel__list--item is-left">
+            <a href="#" class="carousel-link">
+              <div class="carousel-link__wrapper">
+                <picture class="media-gallery-bg" data-lazy="">
+                  <source srcset="./assets/media-dark/wang.jpg" type="image/jpg" media="(max-width: 734px)">
+                  <img src="./assets/media-dark/wang.jpg" alt="">
+                </picture>
+              </div>
+              <div class="carousel-link__content">
+                <div class="carousel-link__content--type">
+                  <button class="btn-apple btn-apple--neutral">Watch the firm</button>
+                  <p class="type-film">
+                    <span>Jackson Wang: Let Loose</span>
+                    Shot on iPhone 17 Pro
+                  </p>
+                </div>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="media-section__dotnav">
+        <div class="dotnav__wrapper">
+          <span class="dotnav__wrapper-point"></span>
+          <span class="dotnav__wrapper-point"></span>
+          <span class="dotnav__wrapper-point"></span>
+          <span class="dotnav__wrapper-point"></span>
+          <span class="dotnav__wrapper-point"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- FOOTER -->
+  <footer class="apple-footer">
+    <div class="apple-footer__wrapper">
+      <div class="footer-des">
+        <p class="footer-des__text">1. Offer available to new subscribers who purchase an eligible device. $9.99/month after trial. Only one offer per Apple Account and only one offer per family if you’re part of a <br />
+          Family Sharing group, regardless of the number of devices you or your family purchase. This offer is not available if you or your family have previously subscribed to <br />
+          Apple Fitness+. Offer good for three months after eligible device activation. Plan automatically renews until cancelled. Restrictions and other terms apply.
+        </p>
+        <p class="footer-des__text">Apple Fitness+ requires a subscription and compatible hardware and software. See <a href="#" class="footer-des__text--link">here</a> for compatibility details.</p>
+        <p class="footer-des__text">To get the newest features, make sure your devices are running the latest software version.</p>
+        <p class="footer-des__text">2. Trade‑in values will vary based on the condition, year, and configuration of your eligible trade‑in device. Not all devices are eligible for credit. You must be at least the age of
+          majority to be eligible to trade in for credit or for an Apple Gift Card. Trade‑in value may be applied toward qualifying new device purchase, or added to an Apple Gift Card. 
+          Actual value awarded is based on receipt of a qualifying device matching the description provided when estimate was made. Sales tax may be assessed on full value of a new
+          device purchase. In‑store trade‑in requires presentation of a valid photo ID (local law may require saving this information). Offer may not be available in all stores and may vary 
+          between in‑store and online trade‑in. Some stores may have additional requirements. Apple or its trade‑in partners reserve the right to refuse, cancel, or limit quantity of any 
+          trade‑in transaction for any reason. More details are available from Apple’s trade-in partner for trade‑in and recycling of eligible devices. Restrictions and limitations may apply.
+        </p>
+        <p class="footer-des__text">To access and use all Apple Card features and products available only to Apple Card users, you must add Apple Card to Wallet on an iPhone or iPad that supports and has the latest version of iOS or iPadOS. Apple Card is subject to credit approval, available only for qualifying applicants in the United States, and issued by Goldman Sachs Bank USA, Salt Lake City Branch.</p>
+        <p class="footer-des__text">Apple Payments Services LLC, a subsidiary of Apple Inc., is a service provider of Goldman Sachs Bank USA for Apple Card and Savings accounts. Neither Apple Inc. nor Apple Payments Services LLC is a bank.</p>
+        <p class="footer-des__text">If you reside in the U.S. territories, please call Goldman Sachs at 877-255-5923 with questions about Apple Card.</p>
+        <p class="footer-des__text">Learn more about how Apple Card applications are evaluated at <a href="#" class="footer-des__text--link">support.apple.com/kb/HT209218.</a></p>
+        <p class="footer-des__text">A subscription is required for Apple Arcade, Apple Fitness+, Apple Music, and Apple TV.</p>
+        <p class="footer-des__text">Features are subject to change. Some features, applications, and services may not be available in all regions or all languages.</p>
+      </div>
+      <div class="footer-business">
+        <div class="footer-business__column">
+          <div class="column-section">
+            <h3 class="column-section__title">Shop and Learn</h3>
+            <ul class="column-section__list">
+              <li><a href="#">Store</a></li>
+              <li><a href="#">Mac</a></li>
+              <li><a href="#">iPad</a></li>
+              <li><a href="#">iPhone</a></li>
+              <li><a href="#">Watch</a></li>
+              <li><a href="#">Vision</a></li>
+              <li><a href="#">AirPods</a></li>
+              <li><a href="#">TV & Home</a></li>
+              <li><a href="#">AirTag</a></li>
+              <li><a href="#">Accessories</a></li>
+              <li><a href="#">Gift Cards</a></li>
+            </ul>
+          </div>
+          <div class="column-section">
+            <h3 class="column-section__title">Apple Wallet</h3>
+            <ul class="column-section__list">
+              <li><a href="#">Wallet</a></li>
+              <li><a href="#">Apple Card</a></li>
+              <li><a href="#">Apple Pay</a></li>
+              <li><a href="#">Apple Cash</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-business__column">
+          <div class="column-section">
+            <h3 class="column-section__title">Account</h3>
+            <ul class="column-section__list">
+              <li><a href="#">Manage Your Apple Account</a></li>
+              <li><a href="#">Apple Store Account</a></li>
+              <li><a href="#">iCloud.com</a></li>
+            </ul>
+          </div>
+          <div class="column-section">
+            <h3 class="column-section__title">Entertainment</h3>
+            <ul class="column-section__list">
+              <li><a href="#">Apple One</a></li>
+              <li><a href="#">Apple TV</a></li>
+              <li><a href="#">Apple Music</a></li>
+              <li><a href="#">Apple Arcade</a></li>
+              <li><a href="#">Apple Fitness+</a></li>
+              <li><a href="#">Apple News+</a></li>
+              <li><a href="#">Apple Podcasts</a></li>
+              <li><a href="#">Apple Books</a></li>
+              <li><a href="#">App Store</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-business__column">
+          <div class="column-section">
+            <h3 class="column-section__title">Apple Store</h3>
+            <ul class="column-section__list">
+              <li><a href="#">Find a Store</a></li>
+              <li><a href="#">Genius Bar</a></li>
+              <li><a href="#">Today at Apple</a></li>
+              <li><a href="#">Group Reservations</a></li>
+              <li><a href="#">Apple Camp</a></li>
+              <li><a href="#">Apple Store App</a></li>
+              <li><a href="#">Certified Refurbished</a></li>
+              <li><a href="#">Apple Trade In</a></li>
+              <li><a href="#">Financing</a></li>
+              <li><a href="#">Carrier Deals at Apple</a></li>
+              <li><a href="#">Order Status</a></li>
+              <li><a href="#">Shopping Help</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-business__column">
+          <div class="column-section">
+            <h3 class="column-section__title">For Business</h3>
+            <ul class="column-section__list">
+              <li><a href="#">Apple and Business</a></li>
+              <li><a href="#">Shop for Business</a></li>
+            </ul>
+          </div>
+      
+          <div class="column-section">
+            <h3 class="column-section__title">For Education</h3>
+            <ul class="column-section__list">
+              <li><a href="#">Apple and Education</a></li>
+              <li><a href="#">Shop for K-12</a></li>
+              <li><a href="#">Shop for College</a></li>
+            </ul>
+          </div>
+      
+          <div class="column-section">
+            <h3 class="column-section__title">For Healthcare</h3>
+            <ul class="column-section__list">
+              <li><a href="#">Apple and Healthcare</a></li>
+            </ul>
+          </div>
+      
+          <div class="column-section">
+            <h3 class="column-section__title">For Government</h3>
+            <ul class="column-section__list">
+              <li><a href="#">Apple and Government</a></li>
+              <li><a href="#">Veterans and Military</a></li>
+              <li><a href="#">State and Local Employees</a></li>
+              <li><a href="#">Federal Employees</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-business__column">
+          <div class="column-section">
+            <h3 class="column-section__title">Apple Values</h3>
+            <ul class="column-section__list">
+              <li><a href="#">Accessibility</a></li>
+              <li><a href="#">Education</a></li>
+              <li><a href="#">Environment</a></li>
+              <li><a href="#">Inclusion and Diversity</a></li>
+              <li><a href="#">Privacy</a></li>
+              <li><a href="#">Racial Equity and Justice</a></li>
+              <li><a href="#">Supply Chain Innovation</a></li>
+            </ul>
+          </div>
+          <div class="column-section">
+            <h3 class="column-section__title">About Apple</h3>
+            <ul class="column-section__list">
+              <li><a href="#">Newsroom</a></li>
+              <li><a href="#">Apple Leadership</a></li>
+              <li><a href="#">Career Opportunities</a></li>
+              <li><a href="#">Investors</a></li>
+              <li><a href="#">Ethics & Compliance</a></li>
+              <li><a href="#">Events</a></li>
+              <li><a href="#">Contact Apple</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-info">
+        <div class="footer-info__shop">
+          <p class="footer-info__shop--desc">
+            More ways to shop: <a href="https://www.apple.com/" class="text-link">Find an Apple Store</a> or <a href="https://www.apple.com/" class="text-link">other retailer</a> near you. 
+          </p>
+          <p class="footer-info__shop--desc">
+            Or call <a href="https://www.apple.com/" class="text-link">1-800-MY-APPLE</a> (1-800-692-7753).
+          </p>
+        </div>
+        <div class="footer-legal">
+          <div class="footer-legal__legacy">
+            <div class="footer-legal__legacy--copy">
+              <p>Copyright © 2026 Apple Inc. All rights reserved.
+              </p>
+            </div>
+            <ul class="footer-legal__legacy--list">
+              <li class="list-item">
+                <a href="#" class="list-item__link">Privacy Policy</a>
+              </li>
+              <li class="list-item">
+                <a href="#" class="list-item__link">Terms of Use</a>
+              </li>
+              <li class="list-item">
+                <a href="#" class="list-item__link">Sales and Refunds</a>
+              </li>
+              <li class="list-item">
+                <a href="#" class="list-item__link">Legal</a>
+              </li>
+              <li class="list-item">
+                <a href="#" class="list-item__link">Site Map</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-legal__lang">
+            <p class="footer-legal__lang--link">United States</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
