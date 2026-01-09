@@ -34,6 +34,11 @@
   border-left-width: 0px;
   border-right-width: 0px;
   overflow: hidden;
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 0.8s cubic-bezier(0.25, 0.1, 0.25, 1),
+    transform 0.8s cubic-bezier(0.25, 0.1, 0.25, 1);
   &__wrapper {
     height: 580px;
     position: relative;
@@ -45,6 +50,12 @@
       padding-top: 47px;
       z-index: 4;
       text-align: center;
+      opacity: 0;
+      transform: translateY(20px);
+      transition:
+        opacity 0.6s ease,
+        transform 0.6s ease;
+      transition-delay: 0.15s;
       &__title {
         @include title(lg);
         margin-bottom: 0;
@@ -138,7 +149,8 @@
       right: auto;
       bottom: 0px;
       top: auto;
-      transform: translatex(-50%);
+      transform: translateX(-50%) scale(1.05);
+      transition: transform 1.2s cubic-bezier(0.25, 0.1, 0.25, 1);
       &.product-1 {
         background-image: url('../assets/section-product/product1.jpg');
       }
@@ -172,6 +184,20 @@
       }
     }
   }
+  &.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  
+    .product-content__img--bg {
+      transform: translateX(-50%) scale(1);
+    }
+  
+    .wrap-introduce {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
   @media only screen and (max-width: $bp-mobile) {
     height: 500px;
     &__wrapper {
@@ -229,6 +255,7 @@
     }
   }
 }
+
 .media-section {
   padding-top: 53px;
   &__title {
@@ -239,15 +266,14 @@
   &.is-light {
     background: #f5f5f7;
     color: #000;
-    .dotnav__wrapper-point {
-      background-color: rgba(0, 0, 0, .48);
-    }
   }
   &.is-dark {
     background: #000;
     color: #fff;
     .dotnav__wrapper-point {
-      background-color: rgba(255, 255, 255, .4);
+      > span {
+        background-color: rgba(255, 255, 255, .4);
+      }
     }
   }
   .media-carousel {
@@ -468,18 +494,29 @@
   }
 
   &__dotnav {
-    padding: 12px 0;
+    padding: 10px 0;
     background: transparent;
     display: flex;
     justify-content: center;
     .dotnav__wrapper {
       display: flex;
       align-items: center;
-      gap: 16px;
-      span {
-        width: 8px;
-        height: 8px;
+      gap: 8px;
+      &-point {
+        padding: 8px;
         border-radius: 50%;
+        cursor: pointer;
+        span {
+          display: flex;
+          width: 8px;
+          height: 8px;
+          border-radius: 50%;
+        }
+        &.is-active {
+          span {
+            background-color: #fff;
+          }
+        }
       }
     }
   }
@@ -559,4 +596,18 @@
   to {
     transform: translateX(50%);
   }
+}
+
+.media-section.is-dark {
+  .media-carousel__list--item {
+    transition:
+      transform 0.8s cubic-bezier(0.25, 0.1, 0.25, 1),
+      opacity 0.6s ease;
+    will-change: transform, opacity;
+  }
+}
+
+.media-carousel__list--item {
+  transition: transform 0.5s cubic-bezier(0.25,0.1,0.25,1), opacity 0.5s ease;
+  will-change: transform, opacity;
 }

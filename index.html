@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Apple</title>
+  <title>Home App</title>
   <link rel="stylesheet" href="css/style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap">
@@ -995,11 +995,6 @@
       </div>
       <div class="media-section__dotnav">
         <div class="dotnav__wrapper">
-          <span class="dotnav__wrapper-point"></span>
-          <span class="dotnav__wrapper-point"></span>
-          <span class="dotnav__wrapper-point"></span>
-          <span class="dotnav__wrapper-point"></span>
-          <span class="dotnav__wrapper-point"></span>
         </div>
       </div>
     </section>
@@ -1007,7 +1002,7 @@
       <h2 class="media-section__title">More from Apple.</h2>
       <div class="media-carousel">
         <ul class="media-carousel__list">
-          <li class="media-carousel__list--item">
+          <li class="media-carousel__list--item"  data-index="0">
             <a href="#" class="carousel-link">
               <div class="carousel-link__wrapper">
                 <picture class="media-gallery-bg" data-lazy="">
@@ -1021,25 +1016,6 @@
                   <p class="type-film">
                     <span>The Underdogs: Blue Screen of Death</span>
                     Apple at Work
-                  </p>
-                </div>
-              </div>
-            </a>
-          </li>
-          <li class="media-carousel__list--item is-right">
-            <a href="#" class="carousel-link">
-              <div class="carousel-link__wrapper">
-                <picture class="media-gallery-bg" data-lazy="">
-                  <source srcset="assets/media-dark/beer.jpg" type="image/jpg" media="(max-width: 734px)">
-                  <img src="assets/media-dark/beer.jpg" alt="">
-                </picture>
-              </div>
-              <div class="carousel-link__content">
-                <div class="carousel-link__content--type">
-                  <button class="btn-apple btn-apple--neutral">Watch the firm</button>
-                  <p class="type-film">
-                    <span>A Critter Carol</span>
-                    Shot on iPhone 17 Pro
                   </p>
                 </div>
               </div>
@@ -1125,11 +1101,21 @@
       </div>
       <div class="media-section__dotnav">
         <div class="dotnav__wrapper">
-          <span class="dotnav__wrapper-point"></span>
-          <span class="dotnav__wrapper-point"></span>
-          <span class="dotnav__wrapper-point"></span>
-          <span class="dotnav__wrapper-point"></span>
-          <span class="dotnav__wrapper-point"></span>
+          <div class="dotnav__wrapper-point">
+            <span></span>
+          </div>
+          <div class="dotnav__wrapper-point">
+            <span></span>
+          </div>
+          <div class="dotnav__wrapper-point">
+            <span></span>
+          </div>
+          <div class="dotnav__wrapper-point">
+            <span></span>
+          </div>
+          <div class="dotnav__wrapper-point">
+            <span></span>
+          </div>
         </div>
       </div>
     </section>
@@ -1364,6 +1350,107 @@
       items.forEach(i => i.classList.remove('is-active'));
       panels.forEach(p => p.classList.remove('is-active'));
     });
+
+    // Contents 
+    const sections = document.querySelectorAll('.product-content');
+    const observer = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target); // chỉ animate 1 lần
+          }
+        });
+      },
+      {
+        threshold: 0.3, // 30% là trigger
+      }
+    );
+    sections.forEach(section => observer.observe(section));
+
+    //Dots
+    (function () {
+      const section = document.querySelector('.media-section.is-dark');
+      if (!section) return;
+
+      const items = Array.from(section.querySelectorAll('.media-carousel__list--item'));
+      const dots = Array.from(section.querySelectorAll('.dotnav__wrapper-point'));
+      const total = items.length;
+      const visibleRange = 2; // 2 item bên trái, 2 bên phải
+      let currentIndex = 0;
+
+      // Initialize CSS transition
+      items.forEach(item => {
+        item.style.transition = 'transform 0.5s cubic-bezier(0.25,0.1,0.25,1), opacity 0.5s ease';
+        item.style.position = 'absolute';
+      });
+
+      function updateCarousel(targetIndex) {
+        const newIndex = ((targetIndex % total) + total) % total; // đảm bảo trong 0..total-1
+        currentIndex = newIndex;
+
+        items.forEach((item, i) => {
+          // offset theo vị trí mới, luôn gần center nhất
+          let offset = i - currentIndex;
+          if (offset > total / 2) offset -= total;
+          if (offset < -total / 2) offset += total;
+
+          item.style.transform = `translateX(calc(${offset} * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))))`;
+          item.style.opacity = Math.abs(offset) <= visibleRange ? '1' : '0';
+          item.style.zIndex = offset === 0 ? '3' : Math.abs(offset) <= visibleRange ? '2' : '0';
+
+          const type = item.querySelector('.carousel-link__content--type');
+          if (type) type.classList.toggle('type-active', offset === 0);
+        });
+
+        dots.forEach((dot, i) => {
+          dot.classList.toggle('is-active', i === currentIndex);
+        });
+      }
+
+      // Click dots
+      dots.forEach((dot, i) => {
+        dot.addEventListener('click', () => {
+          if (i === currentIndex) return;
+          updateCarousel(i);
+        });
+      });
+
+      // Khởi tạo
+      updateCarousel(0);
+    })();
+
+    // Footer
+    document.querySelectorAll('.column-section__title').forEach(title => {
+      title.addEventListener('click', () => {
+        if (!isMobile()) return;
+
+        const section = title.closest('.column-section');
+
+        // (Optional) chỉ mở 1 cái tại 1 thời điểm
+        document.querySelectorAll('.column-section.is-open').forEach(openSection => {
+          if (openSection !== section) {
+            openSection.classList.remove('is-open');
+          }
+        });
+
+        section.classList.toggle('is-open');
+      });
+    });
+
+    const footer = document.querySelector('.apple-footer');
+    const observerFooter = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          footer.classList.add('is-visible');
+          observerFooter.disconnect();
+        }
+      },
+      { threshold: 0.15 }
+    );
+
+    observerFooter.observe(footer);
+
   </script>
 </body>
 </html>
