@@ -330,13 +330,13 @@
             }
           }
         }
-        &.is-right {
-          transform: translate(calc(var(--media-gallery-tile-width) + var(--media-gallery-tile-gap)), 0px);
-        }
-        &.is-left {
-          transform: translate(calc(var(--media-gallery-tile-gap) - var(--media-gallery-tile-width) - 2 * var(--media-gallery-tile-gap)), 0px);
-        }
       }
+    }
+    &__track {
+      display: flex;
+      width: max-content;
+      animation: media-scroll 25s linear infinite;
+      will-change: transform;
     }
   }
   .fam-carousel {
@@ -424,9 +424,31 @@
         }
       }
     }
+    &__track {
+      display: flex;
+      width: max-content;
+      animation: fam-scroll 25s linear infinite;
+      will-change: transform;
+    }
   }
   @for $i from 1 through $fam-max-items {
     $offset: $i - $fam-active-index;
+
+    .media-carousel__list--item:nth-child(#{$i}) {
+      transform: translate(
+        calc(#{$offset} * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))),
+        0
+      );
+  
+      // chỉ show 5 item quanh center
+      @if abs($offset) <= 2 {
+        opacity: 1;
+        z-index: 2;
+      } @else {
+        opacity: 0;
+        z-index: 0;
+      }
+    }
   
     .fam-carousel__list--item:nth-child(#{$i}) {
       transform: translate(
@@ -519,4 +541,22 @@
       }
     }
   } 
+}
+
+@keyframes fam-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes media-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(50%);
+  }
 }

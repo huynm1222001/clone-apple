@@ -730,11 +730,11 @@
 .media-section .media-carousel__list--item .carousel-link__content--type.type-active {
   opacity: 1;
 }
-.media-section .media-carousel__list--item.is-right {
-  transform: translate(calc(var(--media-gallery-tile-width) + var(--media-gallery-tile-gap)), 0px);
-}
-.media-section .media-carousel__list--item.is-left {
-  transform: translate(calc(var(--media-gallery-tile-gap) - var(--media-gallery-tile-width) - 2 * var(--media-gallery-tile-gap)), 0px);
+.media-section .media-carousel__track {
+  display: flex;
+  width: max-content;
+  animation: media-scroll 25s linear infinite;
+  will-change: transform;
 }
 .media-section .fam-carousel {
   display: flex;
@@ -820,13 +820,34 @@
   opacity: 1;
   z-index: 3;
 }
+.media-section .fam-carousel__track {
+  display: flex;
+  width: max-content;
+  animation: fam-scroll 25s linear infinite;
+  will-change: transform;
+}
+.media-section .media-carousel__list--item:nth-child(1) {
+  transform: translate(calc(-3 * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))), 0);
+  opacity: 0;
+  z-index: 0;
+}
 .media-section .fam-carousel__list--item:nth-child(1) {
   transform: translate(calc(-3 * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))), 0);
   opacity: 0;
   z-index: 0;
 }
+.media-section .media-carousel__list--item:nth-child(2) {
+  transform: translate(calc(-2 * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))), 0);
+  opacity: 1;
+  z-index: 2;
+}
 .media-section .fam-carousel__list--item:nth-child(2) {
   transform: translate(calc(-2 * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))), 0);
+  opacity: 1;
+  z-index: 2;
+}
+.media-section .media-carousel__list--item:nth-child(3) {
+  transform: translate(calc(-1 * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))), 0);
   opacity: 1;
   z-index: 2;
 }
@@ -835,8 +856,18 @@
   opacity: 1;
   z-index: 2;
 }
+.media-section .media-carousel__list--item:nth-child(4) {
+  transform: translate(calc(0 * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))), 0);
+  opacity: 1;
+  z-index: 2;
+}
 .media-section .fam-carousel__list--item:nth-child(4) {
   transform: translate(calc(0 * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))), 0);
+  opacity: 1;
+  z-index: 2;
+}
+.media-section .media-carousel__list--item:nth-child(5) {
+  transform: translate(calc(1 * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))), 0);
   opacity: 1;
   z-index: 2;
 }
@@ -845,13 +876,28 @@
   opacity: 1;
   z-index: 2;
 }
+.media-section .media-carousel__list--item:nth-child(6) {
+  transform: translate(calc(2 * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))), 0);
+  opacity: 1;
+  z-index: 2;
+}
 .media-section .fam-carousel__list--item:nth-child(6) {
   transform: translate(calc(2 * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))), 0);
   opacity: 1;
   z-index: 2;
 }
+.media-section .media-carousel__list--item:nth-child(7) {
+  transform: translate(calc(3 * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))), 0);
+  opacity: 0;
+  z-index: 0;
+}
 .media-section .fam-carousel__list--item:nth-child(7) {
   transform: translate(calc(3 * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))), 0);
+  opacity: 0;
+  z-index: 0;
+}
+.media-section .media-carousel__list--item:nth-child(8) {
+  transform: translate(calc(4 * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))), 0);
   opacity: 0;
   z-index: 0;
 }
@@ -860,8 +906,18 @@
   opacity: 0;
   z-index: 0;
 }
+.media-section .media-carousel__list--item:nth-child(9) {
+  transform: translate(calc(5 * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))), 0);
+  opacity: 0;
+  z-index: 0;
+}
 .media-section .fam-carousel__list--item:nth-child(9) {
   transform: translate(calc(5 * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))), 0);
+  opacity: 0;
+  z-index: 0;
+}
+.media-section .media-carousel__list--item:nth-child(10) {
+  transform: translate(calc(6 * (var(--media-gallery-tile-width) + var(--media-gallery-tile-gap))), 0);
   opacity: 0;
   z-index: 0;
 }
@@ -936,6 +992,22 @@
   }
 }
 
+@keyframes fam-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes media-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(50%);
+  }
+}
 .btn-apple, .btn-apple--neutral, .btn-apple--secondary, .btn-apple--primary {
   font-size: 16px;
   line-height: 1.1764805882;
